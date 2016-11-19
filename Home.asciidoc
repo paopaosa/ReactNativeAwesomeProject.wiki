@@ -1,3 +1,15 @@
 Welcome to the ReactNativeAwesomeProject wiki!
 
 
+传递变量给style 到Button.js.
+```
+<Button style={styles.button} />
+
+const styles = SheetStyles.create({
+  button: {
+    height: 44,
+  },
+});
+
+```
+
